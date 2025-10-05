@@ -1,10 +1,9 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import MapViewSimple from "./MapViewSimple";
 import MapView from "./MapView";
 
-const MapViewSimple = dynamic(() => import("@/components/MapViewSimple"), {
+const MapView = dynamic(() => import("@/components/MapView"), {
   ssr: false,     // 👈 MUY IMPORTANTE
   loading: () => <div className="h-full w-full" />, // skeleton opcional
 });
